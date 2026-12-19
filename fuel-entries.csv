@@ -1,0 +1,5 @@
+Vehicle_id,fuel_type,liters,odometer_km,status,shift
+TRK-101,Diesel,85.0,45210,ok,Morning
+TRK-102,Diesel,92.5,38900,ok,Morning
+VAN-204,Petrol,48.0,21450,Check,Afternoon
+TRK-103,Diesel,79.0,51020,OK,Afternoon
